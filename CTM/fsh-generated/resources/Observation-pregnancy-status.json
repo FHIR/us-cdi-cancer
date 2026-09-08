@@ -1,0 +1,53 @@
+{
+  "resourceType": "Observation",
+  "id": "pregnancy-status",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-pregnancystatus"
+    ]
+  },
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "82810-3",
+        "display": "Pregnancy status"
+      }
+    ],
+    "text": "Pregnancy Status"
+  },
+  "category": [
+    {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "code": "social-history",
+          "display": "Social History"
+        }
+      ],
+      "text": "Social History"
+    }
+  ],
+  "status": "final",
+  "subject": {
+    "reference": "Patient/example",
+    "display": "Amy Shaw"
+  },
+  "effectiveDateTime": "2022-08-24T10:39:52+00:00",
+  "performer": [
+    {
+      "reference": "Practitioner/practitioner-1",
+      "display": "Dr Ronald Bone"
+    }
+  ],
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "code": "77386006",
+        "system": "http://snomed.info/sct",
+        "display": "Pregnant"
+      }
+    ],
+    "text": "Pregnant"
+  }
+}

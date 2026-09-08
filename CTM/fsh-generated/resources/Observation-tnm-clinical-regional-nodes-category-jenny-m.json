@@ -1,0 +1,57 @@
+{
+  "resourceType": "Observation",
+  "id": "tnm-clinical-regional-nodes-category-jenny-m",
+  "meta": {
+    "profile": [
+      "http://hl7.org/fhir/us/mcode/StructureDefinition/mcode-tnm-regional-nodes-category"
+    ]
+  },
+  "status": "final",
+  "category": [
+    {
+      "coding": [
+        {
+          "code": "imaging",
+          "system": "http://terminology.hl7.org/CodeSystem/observation-category",
+          "display": "Imaging"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "coding": [
+      {
+        "code": "399534004",
+        "system": "http://snomed.info/sct",
+        "display": "cN category"
+      }
+    ]
+  },
+  "subject": {
+    "reference": "Patient/example"
+  },
+  "effectiveDateTime": "2018-03-16",
+  "performer": [
+    {
+      "reference": "Practitioner/us-core-practitioner-owen-oncologist"
+    }
+  ],
+  "valueCodeableConcept": {
+    "coding": [
+      {
+        "code": "1229967007",
+        "system": "http://snomed.info/sct",
+        "display": "American Joint Committee on Cancer cN0 (qualifier value)"
+      }
+    ]
+  },
+  "method": {
+    "coding": [
+      {
+        "code": "897275008",
+        "system": "http://snomed.info/sct",
+        "display": "American Joint Commission on Cancer, Cancer Staging Manual, 8th edition neoplasm staging system (tumor staging)"
+      }
+    ]
+  }
+}

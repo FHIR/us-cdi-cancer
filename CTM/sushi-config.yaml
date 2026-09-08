@@ -1,0 +1,6 @@
+FSHOnly: true
+fhirVersion: 4.0.1
+canonical: http://fhir.org/guides/onc/ctm
+dependencies:
+   hl7.fhir.us.core: 6.1.0
+   hl7.fhir.us.mcode: 4.0.0

@@ -1,0 +1,6 @@
+title: USCDI+ Clinical Trials Matching Implementation Guide
+description: Implementation guide for cancer clinical trial screening and matching using the USCDI+ Cancer Clinical Trials Matching (CTM) data elements, built on HL7 FHIR R4, US Core 6.1.0, and mCODE 4.0.0. Defines Sponsor-initiated (FHIR query-based) and Provider-initiated (CDS Hooks-based) trial matching workflows.
+version: 0.1.0
+style-root: project
+style-name: next-level-custom-styling
+numbered-headings: true

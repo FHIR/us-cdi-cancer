@@ -1,0 +1,10 @@
+- name: Data Mapping
+  filename: data-mapping.page.md
+- name: Data Exchange -  Provider-initiated Trial Matching
+  filename: provider-initiated.page.md
+- name:     CDS Hooks Card Guidance
+  filename: cds-hooks-card-guidance.page.md
+- name:     CDS Hooks Card Examples
+  filename: cds-hooks-card-examples.page.md
+- name: Data Exchange - Sponsor-initiated Trial Matching
+  filename: sponsor-initiated.page.md

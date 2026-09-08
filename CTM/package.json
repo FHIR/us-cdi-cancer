@@ -1,0 +1,13 @@
+{
+  "name": "fhir.onc.ctm",
+  "version": "0.1.0",
+  "description": "ONC Clinical Trials Matching (CTM) Implementation Guide",
+  "author": "ONC",
+  "fhirVersions": [
+    "4.0.1"
+  ],
+  "dependencies": {
+    "hl7.fhir.us.core": "6.1.0",
+    "hl7.fhir.us.mcode": "4.0.0"
+  }
+}

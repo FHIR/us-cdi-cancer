@@ -1,0 +1,12 @@
+!input/pages/
+!input/pagetemplates/
+!input/pagetemplates-artifacts/
+!input/images/
+!input/styles/
+!input/guide.yaml
+!input/variables.yaml
+!scripts/
+!.github/
+!validator/advisor.json
+!validator/README.md
+!feed.config.json

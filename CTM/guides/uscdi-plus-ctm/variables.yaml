@@ -1,0 +1,14 @@
+# Rendering settings
+expand: yes
+
+# Project details
+project-url-key: uscdi-plus-ctm
+
+# Guide details
+guide-url-key: uscdi-plus-ctm
+guide-title: USCDI+ Clinical Trials Matching Implementation Guide
+guide-status: draft
+publisher-name: ONC
+publisher-url: https://www.healthit.gov/onc
+publish-box: "⚠️ This is a developmental version of the guide and is under active development. Content may change at any time without notice. No official release has been made. The final base canonical URL and hosting location have not yet been determined. This guide should not be used for production implementations."
+

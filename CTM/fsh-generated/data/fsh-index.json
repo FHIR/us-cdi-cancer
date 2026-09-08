@@ -1,0 +1,146 @@
+[
+  {
+    "outputFile": "CapabilityStatement-CTMMatchingService.json",
+    "fshName": "CTMMatchingService",
+    "fshType": "Instance",
+    "fshFile": "CapabilityStatement.fsh",
+    "startLine": 138,
+    "endLine": 153
+  },
+  {
+    "outputFile": "CapabilityStatement-CTMProviderFHIRServer.json",
+    "fshName": "CTMProviderFHIRServer",
+    "fshType": "Instance",
+    "fshFile": "CapabilityStatement.fsh",
+    "startLine": 116,
+    "endLine": 131
+  },
+  {
+    "outputFile": "Condition-primary-cancer-condition-brian-l.json",
+    "fshName": "primary-cancer-condition-brian-l",
+    "fshType": "Instance",
+    "fshFile": "Problems.fsh",
+    "startLine": 6,
+    "endLine": 16
+  },
+  {
+    "outputFile": "Condition-secondary-cancer-condition-brain-mets.json",
+    "fshName": "secondary-cancer-condition-brain-mets",
+    "fshType": "Instance",
+    "fshFile": "Tumor.fsh",
+    "startLine": 11,
+    "endLine": 23
+  },
+  {
+    "outputFile": "MedicationAdministration-cancer-related-medication-admin-cyclophosphamide-jenny-m.json",
+    "fshName": "cancer-related-medication-admin-cyclophosphamide-jenny-m",
+    "fshType": "Instance",
+    "fshFile": "Medications.fsh",
+    "startLine": 7,
+    "endLine": 24
+  },
+  {
+    "outputFile": "Observation-binet-stage-group-B.json",
+    "fshName": "binet-stage-group-B",
+    "fshType": "Instance",
+    "fshFile": "Stage.fsh",
+    "startLine": 13,
+    "endLine": 26
+  },
+  {
+    "outputFile": "Observation-cancer-related-comorbidities-jenny-m.json",
+    "fshName": "cancer-related-comorbidities-jenny-m",
+    "fshType": "Instance",
+    "fshFile": "Comorbidities.fsh",
+    "startLine": 6,
+    "endLine": 26
+  },
+  {
+    "outputFile": "Observation-cbc-hemoglobin.json",
+    "fshName": "cbc-hemoglobin",
+    "fshType": "Instance",
+    "fshFile": "Laboratory.fsh",
+    "startLine": 9,
+    "endLine": 26
+  },
+  {
+    "outputFile": "Observation-ecog-performance-status-fully-active.json",
+    "fshName": "ecog-performance-status-fully-active",
+    "fshType": "Instance",
+    "fshFile": "HealthStatusAssessments.fsh",
+    "startLine": 13,
+    "endLine": 25
+  },
+  {
+    "outputFile": "Observation-karnofsky-performance-status-normal-activity.json",
+    "fshName": "karnofsky-performance-status-normal-activity",
+    "fshType": "Instance",
+    "fshFile": "HealthStatusAssessments.fsh",
+    "startLine": 30,
+    "endLine": 42
+  },
+  {
+    "outputFile": "Observation-pack-years-example.json",
+    "fshName": "pack-years-example",
+    "fshType": "Instance",
+    "fshFile": "HealthStatusAssessments.fsh",
+    "startLine": 67,
+    "endLine": 79
+  },
+  {
+    "outputFile": "Observation-pregnancy-status.json",
+    "fshName": "pregnancy-status",
+    "fshType": "Instance",
+    "fshFile": "HealthStatusAssessments.fsh",
+    "startLine": 47,
+    "endLine": 62
+  },
+  {
+    "outputFile": "Observation-tnm-clinical-distant-metastases-category-jenny-m.json",
+    "fshName": "tnm-clinical-distant-metastases-category-jenny-m",
+    "fshType": "Instance",
+    "fshFile": "Stage.fsh",
+    "startLine": 63,
+    "endLine": 74
+  },
+  {
+    "outputFile": "Observation-tnm-clinical-primary-tumor-category-jenny-m.json",
+    "fshName": "tnm-clinical-primary-tumor-category-jenny-m",
+    "fshType": "Instance",
+    "fshFile": "Stage.fsh",
+    "startLine": 31,
+    "endLine": 42
+  },
+  {
+    "outputFile": "Observation-tnm-clinical-regional-nodes-category-jenny-m.json",
+    "fshName": "tnm-clinical-regional-nodes-category-jenny-m",
+    "fshType": "Instance",
+    "fshFile": "Stage.fsh",
+    "startLine": 47,
+    "endLine": 58
+  },
+  {
+    "outputFile": "Patient-example.json",
+    "fshName": "example",
+    "fshType": "Instance",
+    "fshFile": "PatientDemographics.fsh",
+    "startLine": 6,
+    "endLine": 108
+  },
+  {
+    "outputFile": "Procedure-defib-implant.json",
+    "fshName": "defib-implant",
+    "fshType": "Instance",
+    "fshFile": "Procedures.fsh",
+    "startLine": 9,
+    "endLine": 25
+  },
+  {
+    "outputFile": "Procedure-radiotherapy-treatment-summary-chest-wall-jenny-m.json",
+    "fshName": "radiotherapy-treatment-summary-chest-wall-jenny-m",
+    "fshType": "Instance",
+    "fshFile": "RadiationTherapy.fsh",
+    "startLine": 9,
+    "endLine": 48
+  }
+]

@@ -1,0 +1,8 @@
+- name: Home
+  filename: home.page.md
+- name: Specification
+  filename: specification
+- name: Artifacts
+  filename: artifacts
+- name: Downloads
+  filename: downloads.page.md

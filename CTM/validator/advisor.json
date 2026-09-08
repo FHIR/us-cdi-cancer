@@ -1,0 +1,16 @@
+{
+  // The US Core "detailed-ethnicity" value set composes the VSAC value set
+  // 2.16.840.1.114222.4.11.877, which ships a `vsacOpModifier` modifier extension
+  // on compose.exclude.filter. FHIR rule: a resource carrying an unknown modifier
+  // extension can't be safely processed, so the validator refuses to expand the
+  // value set and then reports our (valid) detailed-ethnicity codes as not-in-set
+  // with a required binding. Dependency/terminology bug, nothing wrong in our IG.
+  //
+  // This id covers ONLY those code-invalid errors. The parallel "Cannot process
+  // resource ... vsacOpModifier" business-rule error has no message id, so the
+  // advisor can't target it -- it's filtered in the workflow report step instead
+  // (see firely_terminal_validation.yaml "Convert Validation Report" filters).
+  "suppress": [
+    "Terminology_TX_Confirm_4a"
+  ]
+}
